@@ -2,136 +2,175 @@
 <html lang="pt-br">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href=" L/maxcdn.bootstrapcdn.com/font-awesome/4.3.0/ css/font-awesome.min.css">
-    <title>Puc Localiza</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PUC Localiza</title>
+
+  <!-- Bootstrap CSS via CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <!-- Estilos customizados -->
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <header>
-        <div class="cabecalho">
-            <h2>PUC Localiza</h2>
-            <input type="text" id="busca" placeholder="Buscar Carros...">
-        </div>
-    </header>
-    <div class="layout">
-        <aside>
-            <div class="menu">
-                <ul>
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="alugar.html">Alugar</a></li>
-                    <li><a href="comprar.html">Comprar</a></li>
-                    <li><a href="novos.html">Novos</a></li>
-                    <li><a href="contato.html">Contatos</a></li>
-                </ul>
-            </div>
-        </aside>
-        <div class="conteudo">
 
-            <!-- SLIDER CARROSSEL -->
-            <div class="slider">
-                <div class="slides">
-                    <div class="slide"><img src="images/g63.jpeg">
-                    </div>
-                    <div class="slide"><img src="images/urus.jpg">
-                    </div>
-                    <div class="slide"><img src="images/x7.jpg">
-                    </div>
-                    <div class="slide"><img src="images/x6.jpg">
-                    </div>
-                    <div class="slide"><img src="images/Jetta-3.jpg">
-                    </div>
-                    <div class="slide"><img src="images/tesla.jpg">
-                    </div>
-                </div>
-            </div>
-
-            <h3>Carros Disponíveis</h3>
-
-            <div class="cards">
-
-                <div class="card">
-                    <img src="images/g63.jpeg">
-                    <div class="info">
-                        <p class="nome">Mercedes-AMG G63</p>
-                        <p class="preco">R$ 20.000/mês</p>
-                        <a class="botao">Alugar</a>
-                    </div>
-                </div>
-
-                <div class="card">
-                    <img src="images/tesla.jpg">
-                    <div class="info">
-                        <p class="nome">Tesla Cybertruck</p>
-                        <p class="preco">R$ 12.000/mês</p>
-                        <a class="botao">Alugar</a>
-                    </div>
-                </div>
-
-                <div class="card">
-                    <img src="images/urus.jpg">
-                    <div class="info">
-                        <p class="nome">Lamborghini Urus</p>
-                        <p class="preco">R$ 26.000/mês</p>
-                        <a class="botao">Alugar</a>
-                    </div>
-                </div>
-
-                <div class="card">
-                    <img src="images/x7.jpg">
-                    <div class="info">
-                        <p class="nome">BMW X7</p>
-                        <p class="preco">R$ 1.554.999</p>
-                        <a class="botao">Comprar</a>
-                    </div>
-                </div>
-
-                <div class="card">
-                    <img src="images/x6.jpg">
-                    <div class="info">
-                        <p class="nome">BMW X6</p>
-                        <p class="preco">R$ 976.999</p>
-                        <a class="botao">Comprar</a>
-                    </div>
-                </div>
-
-                <div class="card">
-                    <img src="images/Jetta-3.jpg">
-                    <div class="info">
-                        <p class="nome">Jetta GLI</p>
-                        <p class="preco">R$ 235.999</p>
-                        <a class="botao">Comprar</a>
-                    </div>
-                </div>
-            </div>
-        </div>
+  <!-- HEADER -->
+  <header>
+    <div class="cabecalho d-flex justify-content-between align-items-center flex-wrap gap-2 px-3 py-3">
+      <h2 class="m-0">PUC Localiza</h2>
+      <input type="text" id="busca" class="form-control" placeholder="Buscar Carros...">
     </div>
-    <footer>
-        <div class="rodape">
-            <P>Localiza Puc, Aqui Você Localiza seu Futuro</P>
+  </header>
+
+  <!-- LAYOUT PRINCIPAL -->
+  <div class="layout d-flex flex-grow-1">
+
+    <!-- MENU LATERAL -->
+    <aside>
+      <div class="menu">
+        <ul class="list-unstyled m-2">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="alugar.html">Alugar</a></li>
+          <li><a href="comprar.html">Comprar</a></li>
+          <li><a href="novos.html">Novos</a></li>
+          <li><a href="contato.html">Contatos</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- CONTEÚDO -->
+    <div class="conteudo flex-grow-1 p-3">
+
+      <!-- SLIDER CARROSSEL BOOTSTRAP -->
+      <div id="carrossel" class="carousel slide mb-4 rounded" data-bs-ride="carousel">
+        <div class="carousel-inner rounded">
+          <div class="carousel-item active">
+            <img src="images/g63.jpeg" class="d-block w-100 slider-img" alt="Mercedes-AMG G63">
+          </div>
+          <div class="carousel-item">
+            <img src="images/urus.jpg" class="d-block w-100 slider-img" alt="Lamborghini Urus">
+          </div>
+          <div class="carousel-item">
+            <img src="images/x7.jpg" class="d-block w-100 slider-img" alt="BMW X7">
+          </div>
+          <div class="carousel-item">
+            <img src="images/x6.jpg" class="d-block w-100 slider-img" alt="BMW X6">
+          </div>
+          <div class="carousel-item">
+            <img src="images/Jetta-3.jpg" class="d-block w-100 slider-img" alt="Jetta GLI">
+          </div>
+          <div class="carousel-item">
+            <img src="images/tesla.jpg" class="d-block w-100 slider-img" alt="Tesla Cybertruck">
+          </div>
         </div>
-    </footer>
-</body>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carrossel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carrossel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
 
-</html>
+      <h3 class="mb-4">Carros Disponíveis</h3>
 
-<script>
+      <!-- CARDS - GRID BOOTSTRAP -->
+      <div class="row g-4" id="lista-cards">
+
+        <div class="col-12 col-md-6 col-lg-4 card-item">
+          <div class="card h-100">
+            <img src="images/g63.jpeg" class="card-img-top" alt="Mercedes-AMG G63">
+            <div class="card-body info">
+              <p class="card-title nome">Mercedes-AMG G63</p>
+              <p class="preco">R$ 20.000/mês</p>
+              <a class="botao">Alugar</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 card-item">
+          <div class="card h-100">
+            <img src="images/tesla.jpg" class="card-img-top" alt="Tesla Cybertruck">
+            <div class="card-body info">
+              <p class="card-title nome">Tesla Cybertruck</p>
+              <p class="preco">R$ 12.000/mês</p>
+              <a class="botao">Alugar</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 card-item">
+          <div class="card h-100">
+            <img src="images/urus.jpg" class="card-img-top" alt="Lamborghini Urus">
+            <div class="card-body info">
+              <p class="card-title nome">Lamborghini Urus</p>
+              <p class="preco">R$ 26.000/mês</p>
+              <a class="botao">Alugar</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 card-item">
+          <div class="card h-100">
+            <img src="images/x7.jpg" class="card-img-top" alt="BMW X7">
+            <div class="card-body info">
+              <p class="card-title nome">BMW X7</p>
+              <p class="preco">R$ 1.554.999</p>
+              <a class="botao">Comprar</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 card-item">
+          <div class="card h-100">
+            <img src="images/x6.jpg" class="card-img-top" alt="BMW X6">
+            <div class="card-body info">
+              <p class="card-title nome">BMW X6</p>
+              <p class="preco">R$ 976.999</p>
+              <a class="botao">Comprar</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 card-item">
+          <div class="card h-100">
+            <img src="images/Jetta-3.jpg" class="card-img-top" alt="Jetta GLI">
+            <div class="card-body info">
+              <p class="card-title nome">Jetta GLI</p>
+              <p class="preco">R$ 235.999</p>
+              <a class="botao">Comprar</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="rodape">
+      <p>Localiza Puc, Aqui Você Localiza seu Futuro</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Script de busca -->
+  <script>
     const busca = document.getElementById("busca");
-    const cards = document.querySelectorAll(".card");
+    const cards = document.querySelectorAll(".card-item");
 
     busca.addEventListener("input", function () {
-        const valor = busca.value.toLowerCase();
+      const valor = busca.value.toLowerCase();
 
-        cards.forEach(card => {
-            const nome = card.querySelector(".nome").textContent.toLowerCase();
-
-            if (nome.includes(valor)) {
-                card.style.display = "block";
-            } else {
-                card.style.display = "none";
-            }
-        });
+      cards.forEach(card => {
+        const nome = card.querySelector(".nome").textContent.toLowerCase();
+        card.style.display = nome.includes(valor) ? "block" : "none";
+      });
     });
-</script>
+  </script>
+
+</body>
+</html>

@@ -16,8 +16,8 @@ No trabalho dessa semana vamos alterar o projeto para que a responsividade da ho
 
 ## Print da versão responsiva com Bootstrap [DESKTOP]
 
-![PUC Localiza DeskTop](public/images/Site%20DeskTop.png)
+![PUC Localiza DeskTop](public/images/DESKTOP.jpg)
 
-## Print da versão responsiva com Bootstrap [MOBILE] (*)
+## Print da versão responsiva com Bootstrap [MOBILE]
 
-![PUC Localiza Mobile](public/images/Site%20Mobile.png)
+![PUC Localiza Mobile](public/images/MOBILE.jpg)
